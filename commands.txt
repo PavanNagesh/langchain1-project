@@ -3,3 +3,14 @@ uv init
 uv add langchain
 uv add langchain-openai
 uv add python-dotenv black isort
+
+black .  --> Code formatted
+
+isort .
+
+python -m pip install langchain-ollama
+
+to run ollama in main.py,
+run and debug
+play button on top(you get "hello from langchain")
+then play button in blue on top of page
